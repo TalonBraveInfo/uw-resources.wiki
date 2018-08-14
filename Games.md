@@ -8,6 +8,7 @@ Here are a list of games that have been stripped down in pursuit of left overs f
 | Deus Ex: Invisible War | PC/RETAIL | Completed | Loads of left over config files. |
 | Devastation | PC/RETAIL | Completed | Absolutely nothing. |
 | Harry Potter and the Chamber of Secrets | PC/BETA | Completed | Uses late version of UE1 with engine changes pulled across from Unreal Warfare, nothing beyond this unfortunately. |
+| Harry Potter and the Prisoner of Azkaban | PC/RETAIL | Completed | Absolutely nothing. |
 | Lemony Snicket's A Series of Unfortunate Events | PC/RETAIL | Pending | |
 | Magna Carta: Crimson Stigmata | PS2/RETAIL | Pending | |
 | Shadow Ops: Red Mercury | PC/RETAIL | Completed | Absolutely nothing. |
