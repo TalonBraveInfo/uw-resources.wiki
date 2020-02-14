@@ -11,6 +11,7 @@ Here are a list of games that have been stripped down in pursuit of left overs f
 | Harry Potter and the Prisoner of Azkaban | PC/RETAIL | Completed | Absolutely nothing. |
 | Lemony Snicket's A Series of Unfortunate Events | PC/RETAIL | Pending | |
 | Magna Carta: Crimson Stigmata | PS2/RETAIL | Pending | |
+| New Legends | XBOX | Pending | |
 | Open Season | | Pending | |
 | Shadow Ops: Red Mercury | PC/RETAIL | Completed | Absolutely nothing. |
 | Twin Caliber | PS2/RETAIL | In progress | Left-over config files, and possibly some textures. Currently working on pulling data. |
