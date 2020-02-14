@@ -12,6 +12,6 @@ Here are a list of games that have been stripped down in pursuit of left overs f
 | Lemony Snicket's A Series of Unfortunate Events | PC/RETAIL | Pending | |
 | Magna Carta: Crimson Stigmata | PS2/RETAIL | Pending | |
 | Shadow Ops: Red Mercury | PC/RETAIL | Completed | Absolutely nothing. |
-| Twin Caliber | PS2/RETAIL | Pending | |
+| Twin Caliber | PS2/RETAIL | In progress | Left-over config files, and possibly some textures. Currently working on pulling data. |
 | XIII | PC/RETAIL | Pending | |
 | XIII | PS2/RETAIL | In progress | So far, some left-over UnrealScript and config files. |
